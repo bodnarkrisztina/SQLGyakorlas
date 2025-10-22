@@ -1,0 +1,2 @@
+# SQLGyakorlas
+sql lekérdezések megoldások
